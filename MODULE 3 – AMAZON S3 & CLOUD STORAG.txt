@@ -1,0 +1,517 @@
+MODULE 3 – AMAZON S3 & CLOUD STORAGE
+Internship Project: Static Portfolio Website Deployment Using Amazon S3
+
+Duration: 26/11/2026 – 30/11/2026
+Level: Intermediate
+1. Project Overview
+The objective of this project is to create a personal portfolio website using HTML and CSS, deploy it using Amazon S3 Static Website Hosting, and upload all project files and screenshots to a GitHub repository.
+Key Objectives
+1. Learn S3 buckets, objects, permissions, and storage classes.
+2. Create and configure an S3 bucket.
+3. Upload and manage files using S3.
+4. Understand basic S3 access control.
+5. Deploy a static portfolio website using Amazon S3.
+Technologies Used
+- Amazon S3
+- AWS Management Console
+- HTML
+- CSS
+- GitHub
+- Web Browser
+
+2. Create the Project Folder
+Create a folder on your computer named:
+
+Module_3_S3_Portfolio
+
+Inside the folder, create the following structure:
+Module_3_S3_Portfolio/
+│
+├── index.html
+├── style.css
+├── README.md
+│
+└── screenshots/
+
+
+You can create these files using Visual Studio Code or Notepad.
+
+3. Create the Portfolio Website Using HTML
+Open index.html and paste the following code.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Hello, Welcome to My Portfolio!</h2>
+        <h3>I am an AWS Cloud Computing Learner</h3>
+        <p>Interested in AWS, Cloud Computing and DevOps.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a fresher interested in cloud computing and
+            AWS technologies. I am learning cloud infrastructure,
+            networking, Linux and DevOps concepts.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>AWS - EC2, S3, IAM, VPC</li>
+            <li>Linux Fundamentals</li>
+            <li>Networking Fundamentals</li>
+            <li>Git and GitHub</li>
+            <li>HTML and CSS</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>AWS Cloud Storage Project</h3>
+            <p>
+                Learned to store and manage files using
+                Amazon S3.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Static Portfolio Website</h3>
+            <p>
+                Created a static portfolio website and
+                deployed it using Amazon S3.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: your-email@example.com</p>
+        <p>GitHub: Add your GitHub profile link</p>
+    </section>
+
+    <footer>
+        <p>My Portfolio | Hosted on Amazon S3</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+Replace the sample email and GitHub details with your own information before publishing. Include only skills and projects you have actually worked on.
+
+4. Create the Website Design Using CSS
+Open style.css and paste the following code.
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 35px;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #1d4ed8;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+.project {
+    background: #eff6ff;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 22px;
+    }
+}
+
+
+
+
+5. Test the Website Locally
+Before uploading the website to AWS:
+1. Save index.html.
+2. Save style.css.
+3. Open the project folder.
+4. Double-click index.html.
+5. The website should open in your browser.
+6. Check Home, About, Skills, Projects, and Contact.
+7. Verify that the navigation links work.
+If the website has no styling, check whether style.css is saved in the same folder as index.html.
+
+6. Create an Amazon S3 Bucket
+
+
+
+
+
+
+
+
+aws.amazon.com
+
+
+Follow these steps:
+1. Open AWS Management Console.
+2. Sign in using your internship AWS account.
+3. Search for S3.
+4. Open Amazon S3.
+5. Click Create bucket.
+6. Enter a globally unique bucket name.
+Example:
+my-portfolio-website-2026-unique
+
+
+7. Select your preferred AWS Region.
+8. Keep Object Ownership as Bucket owner enforced.
+9. Keep default encryption enabled.
+10. Click Create bucket.
+Your S3 bucket is now created.
+
+7. Upload Website Files to S3
+
+
+
+
+
+
+
+
+sudheer-baraker.medium.com
+
+
+1. Open your newly created S3 bucket.
+2. Click Upload.
+3. Click Add files.
+4. Select index.html.
+5. Select style.css.
+6. Add your images if you have any.
+7. Click Upload.
+8. Wait until the upload is completed.
+Your bucket should contain:
+S3 Bucket
+│
+├── index.html
+├── style.css
+│
+└── images/
+
+
+The images folder is optional.
+
+8. Enable Static Website Hosting
+
+
+
+
+
+
+
+
+dev.to
+
+
+1. Open your S3 bucket.
+2. Select the Properties tab.
+3. Scroll down to Static website hosting.
+4. Click Edit.
+5. Select Enable.
+6. Choose Host a static website.
+7. Enter the index document:
+index.html
+
+
+8. Leave the error document blank for this exercise.
+9. Click Save changes.
+Static website hosting is now enabled.
+
+9. Configure S3 Access Permissions
+For the basic S3 static website endpoint, visitors need public read access to the website objects.
+
+Security warning: Use a dedicated bucket containing only public portfolio files. Never upload private documents, personal records, passwords, AWS access keys, or confidential information. Do not change account-wide public access settings.
+9.1 Review Block Public Access
+1. Open your dedicated S3 bucket.
+2. Select Permissions.
+3. Find Block public access (bucket settings).
+4. Click Edit.
+5. Only if your internship account permits public website hosting, adjust the bucket-level settings that prevent the required public-read policy.
+6. Confirm the warning and save.
+If your organization or internship account prevents public access, do not bypass the restriction. Ask your instructor for an approved hosting setup.
+9.2 Add a Bucket Policy
+Under Permissions, find Bucket policy and click Edit.
+
+Paste the following policy:
+
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PublicReadForPortfolioWebsite",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::YOUR-BUCKET-NAME/*"
+    }
+  ]
+}
+
+
+
+Replace YOUR-BUCKET-NAME with your actual S3 bucket name.
+
+For example:
+arn:aws:s3:::my-portfolio-website-2026-unique/*
+
+
+Click Save changes.
+
+This policy allows visitors to read objects in your bucket. It does not allow visitors to upload, modify, or delete your files.
+
+10. Open Your Deployed Website
+
+
+
+
+
+
+
+
+nodeployfriday.com
+
+
+1. Open your S3 bucket.
+2. Select Properties.
+3. Scroll down to Static website hosting.
+4. Find Bucket website endpoint.
+5. Copy the endpoint.
+6. Paste it into your web browser.
+Your portfolio website should now be accessible.
+Deployment milestone
+If you see 403 Forbidden:
+- Check whether index.html exists.
+- Check the bucket policy and bucket name.
+- Check the Block Public Access settings.
+- Confirm that your account permits public access.
+Note: The basic S3 website endpoint uses HTTP, not HTTPS. For HTTPS, you can use CloudFront with S3 as the origin.
+
+11. Take Screenshots for Your Project
+Capture the following screenshots from your AWS account.
+Screenshot name	What it should show
+01_bucket_created.png	Successfully created S3 bucket
+02_files_uploaded.png	HTML and CSS files uploaded
+03_static_hosting.png	Static website hosting enabled
+04_bucket_policy.png	Bucket policy configuration
+05_website_deployed.png	Portfolio website opened in browser
+
+Save all screenshots inside the screenshots folder.
+
+Do not expose private AWS account details or credentials in screenshots.
+
+12. Create README.md
+Create a file named README.md inside your project folder.
+
+Paste the following content:
+
+# Module 3 - Amazon S3 Static Portfolio Website
+
+## Project Overview
+
+Created and deployed a static portfolio website using Amazon S3.
+
+## AWS Services Used
+
+- Amazon S3
+- S3 Static Website Hosting
+- S3 Bucket Policy
+
+## Technologies Used
+
+- HTML
+- CSS
+- AWS Management Console
+
+## Project Features
+
+- Home section
+- About Me
+- Technical Skills
+- Projects
+- Contact Information
+
+## Implementation Steps
+
+1. Created an S3 bucket.
+2. Uploaded HTML and CSS files.
+3. Enabled static website hosting.
+4. Configured website read permissions.
+5. Tested the deployed website.
+
+## Website URL
+
+Paste your actual S3 website endpoint here.
+
+## Screenshots
+
+See the screenshots folder for deployment evidence.
+
+## Learning Outcome
+
+Learned how to create an S3 bucket, upload objects,
+configure access permissions, and host a static website.
+
+
+
+Replace the website URL placeholder with your actual S3 website endpoint.
+
+13. Upload Your Project to GitHub
+
+
+
+
+
+
+
+
+recodehive.com
+
+
+Follow these steps:
+1. Open GitHub.
+2. Sign in to your account.
+3. Open your existing internship repository.
+4. Click Add file.
+5. Select Upload files.
+6. Open your Module_3_S3_Portfolio folder.
+7. Select all files and the screenshots folder.
+8. Drag them into the GitHub upload area.
+9. Scroll down to Commit changes.
+10. Enter this commit message:
+Completed Module 3 - Amazon S3 Static Portfolio Website
+
+
+11. Click Commit changes.
+12. Open the repository and confirm that your files are visible.
+
+14. Final GitHub Repository Structure
+Your repository should look like this:
+Module_3_S3_Portfolio/
+│
+├── index.html
+├── style.css
+├── README.md
+│
+└── screenshots/
+    │
+    ├── 01_bucket_created.png
+    ├── 02_files_uploaded.png
+    ├── 03_static_hosting.png
+    ├── 04_bucket_policy.png
+    └── 05_website_deployed.png
+
+
+
+15. Final Submission Checklist
+Before submitting your GitHub repository link, verify everything:
+- [ ] Portfolio website created using HTML.
+- [ ] CSS design completed.
+- [ ] Website tested locally.
+- [ ] S3 bucket created.
+- [ ] HTML and CSS files uploaded to S3.
+- [ ] Static website hosting enabled.
+- [ ] Bucket access permissions configured.
+- [ ] Website endpoint tested successfully.
+- [ ] All five screenshots saved.
+- [ ] README.md completed.
+- [ ] Project files uploaded to GitHub.
+- [ ] GitHub repository link copied for internship submission.
+
+16. AWS Cleanup and Cost Safety
+After completing the project:
+1. Check your AWS billing dashboard.
+2. Follow your instructor's instructions about keeping or deleting the deployment.
+3. If cleanup is permitted, remove the uploaded objects.
+4. Delete your test bucket if you no longer need it.
+5. Check for other billable resources you created.
+Remember that AWS services can incur charges even during learning activities.
+
+17. Project Conclusion
+In this project, I learned how to use Amazon S3 for cloud storage and static website hosting.
+
+I created an S3 bucket, uploaded website files, configured static website hosting, understood bucket policies and access permissions, and deployed a portfolio website using Amazon S3.
+
+This project helped me gain practical knowledge of AWS cloud storage, object management, website deployment, and basic cloud security.
+
